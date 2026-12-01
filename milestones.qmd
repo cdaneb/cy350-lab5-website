@@ -1,0 +1,74 @@
+---
+title: "Milestones"
+subtitle: "The road from R-Day to Graduation for the Class of {{< var class >}}"
+---
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4}
+```{=html}
+<div class="milestone-card">
+  <h3 class="card-title">Affirmation</h3>
+  <div class="card-date">{{< var milestones.affirmation.label >}}</div>
+  <p>Cows commit to finishing at West Point and serving in the Army — the start of the service obligation.</p>
+  <div class="mini-countdown" data-countdown data-target="{{< var milestones.affirmation.date >}}" data-done="✓ Complete"></div>
+</div>
+```
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4}
+```{=html}
+<div class="milestone-card">
+  <h3 class="card-title">500th Night</h3>
+  <div class="card-date">{{< var milestones.fivehundredth.label >}}</div>
+  <p>Five hundred nights until graduation, celebrated with a formal dinner and dance.</p>
+  <div class="mini-countdown" data-countdown data-target="{{< var milestones.fivehundredth.date >}}" data-done="✓ Complete"></div>
+</div>
+```
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4}
+```{=html}
+<div class="milestone-card">
+  <h3 class="card-title">Ring Weekend</h3>
+  <div class="card-date">{{< var milestones.ring.label >}}</div>
+  <p>Firsties receive the West Point class ring, the most enduring symbol of the Long Gray Line.</p>
+  <div class="mini-countdown" data-countdown data-target="{{< var milestones.ring.date >}}" data-done="✓ Complete"></div>
+</div>
+```
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4}
+```{=html}
+<div class="milestone-card">
+  <h3 class="card-title">Branch Night</h3>
+  <div class="card-date">{{< var milestones.branch.label >}}</div>
+  <p>Firsties open their envelopes and learn which Army branch they will serve in.</p>
+  <div class="mini-countdown" data-countdown data-target="{{< var milestones.branch.date >}}" data-done="✓ Complete"></div>
+</div>
+```
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4}
+```{=html}
+<div class="milestone-card">
+  <h3 class="card-title">100th Night</h3>
+  <div class="card-date">{{< var milestones.hundredth.label >}}</div>
+  <p>One hundred nights to go — the final big class celebration before graduation.</p>
+  <div class="mini-countdown" data-countdown data-target="{{< var milestones.hundredth.date >}}" data-done="✓ Complete"></div>
+</div>
+```
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4}
+```{=html}
+<div class="milestone-card is-graduation">
+  <h3 class="card-title">Graduation</h3>
+  <div class="card-date">{{< var graduation.label >}}</div>
+  <p>Commissioning as Second Lieutenants and the hat toss at Michie Stadium.</p>
+  <div class="mini-countdown" data-countdown data-target="{{< var graduation.date >}}" data-done="Graduated!"></div>
+</div>
+```
+:::
+:::
+
+[Dates are approximate and will be updated as the Academy publishes its calendar.]{.estimate-note}

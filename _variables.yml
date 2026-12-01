@@ -1,0 +1,26 @@
+# Single source of truth for every date on the site.
+# Format: ISO 8601 with Eastern offset (EDT = -04:00, EST = -05:00).
+# Dates are best estimates until USMA publishes the official calendar.
+
+class: "2028"
+
+graduation:
+  date: "2028-05-27T10:00:00-04:00"
+  label: "Saturday, 27 May 2028"
+
+milestones:
+  affirmation:
+    date: "2026-08-15T19:00:00-04:00"
+    label: "August 2026"
+  fivehundredth:
+    date: "2027-01-13T18:00:00-05:00"
+    label: "January 2027"
+  ring:
+    date: "2027-08-28T18:00:00-04:00"
+    label: "August 2027"
+  branch:
+    date: "2027-11-11T18:00:00-05:00"
+    label: "November 2027"
+  hundredth:
+    date: "2028-02-17T18:00:00-05:00"
+    label: "February 2028"

@@ -2,4 +2,24 @@
 title: "About"
 ---
 
-About this site
+**Class of {{< var class >}} Countdown** is a small website that counts down the
+days until graduation for the United States Military Academy Class of
+{{< var class >}}. It was built with [Quarto](https://quarto.org) for CY350, Lab 5.
+
+## How it works
+
+- Every date on the site lives in a single file, `_variables.yml`.
+- A small script (`assets/js/countdown.js`) computes the time remaining in your
+  browser, so the countdown is always current without rebuilding the site.
+
+## About the dates
+
+Graduation is assumed to be **{{< var graduation.label >}}**, following the
+pattern of recent years (the Saturday before Memorial Day). Milestone dates are
+approximate. All of them will be updated once USMA publishes the official
+calendar.
+
+## Disclaimer
+
+This is an unofficial student project. It is not affiliated with or endorsed by
+the United States Military Academy, the U.S. Army, or the Department of Defense.

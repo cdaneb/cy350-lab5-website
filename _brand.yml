@@ -1,0 +1,28 @@
+color:
+  palette:
+    black: "#0B0B0B"
+    gold: "#C5A253"
+    gold-light: "#E3CB8A"
+    gray: "#6E6E6E"
+    gray-light: "#EDEBE6"
+    white: "#FFFFFF"
+  background: white
+  foreground: black
+  primary: black
+  secondary: gray
+  light: gray-light
+  dark: black
+  link: "#7A5E1E"
+
+typography:
+  fonts:
+    - family: Cinzel
+      source: google
+      weight: [500, 700, 900]
+    - family: Source Sans 3
+      source: google
+      weight: [400, 600, 700]
+  base: Source Sans 3
+  headings:
+    family: Cinzel
+    weight: 700

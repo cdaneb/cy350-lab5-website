@@ -1,0 +1,133 @@
+/*-- scss:defaults --*/
+$wp-black: #0B0B0B;
+$wp-gold: #C5A253;
+$wp-gold-light: #E3CB8A;
+$wp-gray: #6E6E6E;
+$wp-gray-light: #EDEBE6;
+
+$navbar-bg: $wp-black;
+$navbar-fg: $wp-gold-light;
+$navbar-hl: $wp-gold;
+$footer-bg: $wp-black;
+$footer-fg: $wp-gold-light;
+
+/*-- scss:rules --*/
+.navbar-title, h1, h2, h3, .countdown-label, .card-title {
+  letter-spacing: 0.04em;
+}
+
+.navbar { border-bottom: 3px solid $wp-gold; }
+.nav-footer { border-top: 3px solid $wp-gold; font-family: "Cinzel", serif; }
+
+/* ---------- Hero (home page) ---------- */
+.hero {
+  background:
+    radial-gradient(ellipse at top, rgba($wp-gold, 0.18), transparent 60%),
+    $wp-black;
+  color: $wp-gray-light;
+  text-align: center;
+  padding: clamp(2.5rem, 8vw, 5rem) 1rem;
+  border-bottom: 4px solid $wp-gold;
+  margin-top: -1rem;
+  margin-bottom: 2.5rem;
+
+  .eyebrow {
+    font-family: "Cinzel", serif;
+    color: $wp-gold;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    font-size: 0.95rem;
+    margin: 0;
+  }
+  .hero-title {
+    font-family: "Cinzel", serif;
+    font-weight: 900;
+    color: #fff;
+    font-size: clamp(2rem, 6vw, 3.5rem);
+    margin: 0.5rem 0 1.5rem;
+    border: none;
+  }
+  .stars { color: $wp-gold; letter-spacing: 0.6em; }
+}
+
+/* ---------- Countdown ---------- */
+.countdown-days {
+  font-family: "Cinzel", serif;
+  font-weight: 900;
+  color: $wp-gold;
+  font-size: clamp(4.5rem, 20vw, 10rem);
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  text-shadow: 0 0 30px rgba($wp-gold, 0.35);
+}
+.countdown-label {
+  font-family: "Cinzel", serif;
+  text-transform: uppercase;
+  color: $wp-gray-light;
+  font-size: 1.1rem;
+  margin-top: 0.5rem;
+}
+.countdown-clock {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1.75rem;
+
+  .unit {
+    min-width: 5rem;
+    padding: 0.75rem 0.5rem;
+    border: 1px solid rgba($wp-gold, 0.6);
+    border-radius: 6px;
+    background: rgba(255, 255, 255, 0.04);
+  }
+  .num {
+    display: block;
+    font-size: 1.9rem;
+    font-weight: 700;
+    color: #fff;
+    font-variant-numeric: tabular-nums;
+  }
+  .lbl {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    color: $wp-gold-light;
+  }
+}
+.target-date { margin-top: 1.5rem; color: $wp-gold-light; font-style: italic; }
+
+/* ---------- Milestone cards ---------- */
+.milestone-card {
+  height: 100%;
+  border: 1px solid $wp-gray-light;
+  border-top: 5px solid $wp-gold;
+  border-radius: 6px;
+  padding: 1.25rem 1.25rem 1rem;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+
+  .card-title { font-family: "Cinzel", serif; font-weight: 700; font-size: 1.25rem; margin: 0; }
+  .card-date { color: $wp-gray; font-size: 0.9rem; margin-bottom: 0.75rem; }
+  .mini-countdown {
+    font-family: "Cinzel", serif;
+    font-weight: 900;
+    font-size: 2rem;
+    color: $wp-black;
+    margin-top: 0.5rem;
+  }
+  &.is-past {
+    border-top-color: $wp-gray;
+    opacity: 0.75;
+    .mini-countdown { color: $wp-gray; font-size: 1.25rem; }
+  }
+  &.is-graduation {
+    background: $wp-black;
+    color: $wp-gray-light;
+    border-color: $wp-gold;
+    .card-title, .mini-countdown { color: $wp-gold; }
+    .card-date { color: $wp-gold-light; }
+  }
+}
+
+.estimate-note { color: $wp-gray; font-size: 0.85rem; font-style: italic; }

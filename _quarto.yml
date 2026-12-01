@@ -1,21 +1,32 @@
 project:
   type: website
+  resources:
+    - assets/js/countdown.js
 
 website:
-  title: "lab_5_website"
+  title: "Class of 2028 Countdown"
+  favicon: assets/img/star.svg
   navbar:
+    background: dark
     left:
       - href: index.qmd
-        text: Home
-      - about.qmd
+        text: Countdown
+      - href: milestones.qmd
+        text: Milestones
+      - href: about.qmd
+        text: About
+  page-footer:
+    background: dark
+    left: "★ Duty, Honor, Country ★"
+    right: "Beat Navy!"
 
 format:
   html:
     theme:
       - cosmo
       - brand
-    css: styles.css
-    toc: true
-
-
-
+      - assets/css/theme.scss
+    toc: false
+    include-after-body:
+      text: |
+        <script src="assets/js/countdown.js"></script>

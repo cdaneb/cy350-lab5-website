@@ -1,7 +1,33 @@
 ---
-title: "lab_5_website"
+pagetitle: "Class of 2028 Countdown"
+page-layout: full
 ---
 
-This is a Quarto website.
+::: {.column-screen}
+```{=html}
+<section class="hero">
+  <p class="eyebrow">United States Military Academy · West Point</p>
+  <div class="hero-title" role="heading" aria-level="1">Class of {{< var class >}}</div>
+  <div data-countdown data-mode="full"
+       data-target="{{< var graduation.date >}}"
+       data-done="Graduated! Congratulations, 2LTs!">
+    <noscript>Enable JavaScript to see the live countdown.</noscript>
+  </div>
+  <p class="target-date">Graduation Day · {{< var graduation.label >}} · Michie Stadium</p>
+  <p class="stars">★ ★ ★</p>
+</section>
+```
+:::
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+::: {.content-block style="max-width: 720px; margin: 0 auto; text-align: center;"}
+## The Long Gray Line
+
+Every day on this clock is one more day of reveille, formations, WPRs, and
+Saturday inspections between the Class of {{< var class >}} and the day they
+toss their hats into the sky over Michie Stadium and take the oath as
+Second Lieutenants.
+
+See the [Milestones](milestones.qmd) page for the stops along the way.
+
+[Graduation date is an estimate until USMA publishes the official calendar.]{.estimate-note}
+:::
