@@ -2,24 +2,42 @@
 title: "About"
 ---
 
-**Class of {{< var class >}} Countdown** is a small website that counts down the
-days until graduation for the United States Military Academy Class of
-{{< var class >}}. It was built with [Quarto](https://quarto.org) for CY350, Lab 5.
+I built this site for CY350, Lab 5. A countdown is the kind of thing you end up
+checking more often than you'd admit, so it may as well look good.
+
+```{=html}
+<figure class="photo">
+  <img src="assets/img/cadet-chapel.jpg" alt="The Cadet Chapel at West Point, a gray granite Gothic building with a square tower">
+  <figcaption>{{< var photos.chapel.caption >}}
+    Photo: <a href="{{< var photos.chapel.url >}}">{{< var photos.chapel.credit >}}</a>.</figcaption>
+</figure>
+```
 
 ## How it works
 
-- Every date on the site lives in a single file, `_variables.yml`.
-- A small script (`assets/js/countdown.js`) computes the time remaining in your
-  browser, so the countdown is always current without rebuilding the site.
+The site is built with [Quarto](https://quarto.org). Every date lives in one
+file, `_variables.yml`. A short script works out the numbers in your browser
+each time you load the page, so the count is always current.
 
-## About the dates
+Days are counted as calendar days, so the number changes once at midnight
+rather than ticking down by the hour. Graduation is set for
+**{{< var graduation.label >}}**.
 
-Graduation is assumed to be **{{< var graduation.label >}}**, following the
-pattern of recent years (the Saturday before Memorial Day). Milestone dates are
-approximate. All of them will be updated once USMA publishes the official
-calendar.
+## Photo credits {#photo-credits}
 
-## Disclaimer
+All photos come from Wikimedia Commons and were resized for the web.
 
-This is an unofficial student project. It is not affiliated with or endorsed by
-the United States Military Academy, the U.S. Army, or the Department of Defense.
+- **Trophy Point at dawn** (home page): [Ahodges7]({{< var photos.trophy_point.url >}}),
+  licensed [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+- **Class of 2019 hat toss** (home page): [U.S. Army]({{< var photos.hat_toss.url >}}),
+  public domain as a work of the U.S. federal government.
+- **The Plain in October** (milestones): [Ahodges7]({{< var photos.plain.url >}}),
+  released into the public domain by the author.
+- **The Cadet Chapel** (this page): [Ahodges7]({{< var photos.chapel.url >}}),
+  released into the public domain by the author.
+
+## The fine print
+
+This is an unofficial student project. It is not affiliated with or endorsed
+by the United States Military Academy, the U.S. Army, or the Department of
+Defense. Appearance of U.S. Army imagery does not imply endorsement.

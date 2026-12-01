@@ -1,74 +1,61 @@
 ---
 title: "Milestones"
-subtitle: "The road from R-Day to Graduation for the Class of {{< var class >}}"
 ---
 
-::: {.grid}
-::: {.g-col-12 .g-col-md-6 .g-col-lg-4}
-```{=html}
-<div class="milestone-card">
-  <h3 class="card-title">Affirmation</h3>
-  <div class="card-date">{{< var milestones.affirmation.label >}}</div>
-  <p>Cows commit to finishing at West Point and serving in the Army — the start of the service obligation.</p>
-  <div class="mini-countdown" data-countdown data-target="{{< var milestones.affirmation.date >}}" data-done="✓ Complete"></div>
-</div>
-```
-:::
+The big nights between R-Day and graduation for the Class of {{< var class >}}.
+The dot moves down the list as each one passes.
 
-::: {.g-col-12 .g-col-md-6 .g-col-lg-4}
 ```{=html}
-<div class="milestone-card">
-  <h3 class="card-title">500th Night</h3>
-  <div class="card-date">{{< var milestones.fivehundredth.label >}}</div>
-  <p>Five hundred nights until graduation, celebrated with a formal dinner and dance.</p>
-  <div class="mini-countdown" data-countdown data-target="{{< var milestones.fivehundredth.date >}}" data-done="✓ Complete"></div>
-</div>
-```
-:::
+<figure class="photo wide">
+  <img src="assets/img/plain-autumn.jpg" alt="The Plain at West Point in autumn, with the Hudson River and Battle Monument beyond">
+  <figcaption>{{< var photos.plain.caption >}}
+    Photo: <a href="{{< var photos.plain.url >}}">{{< var photos.plain.credit >}}</a>.</figcaption>
+</figure>
 
-::: {.g-col-12 .g-col-md-6 .g-col-lg-4}
-```{=html}
-<div class="milestone-card">
-  <h3 class="card-title">Ring Weekend</h3>
-  <div class="card-date">{{< var milestones.ring.label >}}</div>
-  <p>Firsties receive the West Point class ring, the most enduring symbol of the Long Gray Line.</p>
-  <div class="mini-countdown" data-countdown data-target="{{< var milestones.ring.date >}}" data-done="✓ Complete"></div>
-</div>
+<ol class="timeline">
+  <li data-date="{{< var rday.date >}}">
+    <span class="when mono">{{< var rday.label >}}</span>
+    <h3>R-Day</h3>
+    <p>Reporting in at Ike Hall. Haircuts, the cadet in the red sash, and an oath on the Plain by evening.</p>
+    <span class="left" data-countdown data-target="{{< var rday.date >}}" data-suffix=" days to go" data-done="Done"></span>
+  </li>
+  <li data-date="{{< var milestones.affirmation.date >}}">
+    <span class="when mono">{{< var milestones.affirmation.label >}}</span>
+    <h3>Affirmation</h3>
+    <p>The start of cow year, and the point where the commitment to serve becomes official.</p>
+    <span class="left" data-countdown data-target="{{< var milestones.affirmation.date >}}" data-suffix=" days to go" data-done="Done"></span>
+  </li>
+  <li data-date="{{< var milestones.fivehundredth.date >}}">
+    <span class="when mono">{{< var milestones.fivehundredth.label >}}</span>
+    <h3>500th Night</h3>
+    <p>Five hundred nights out. A formal dinner and a dance in the middle of a gray Hudson Valley January.</p>
+    <span class="left" data-countdown data-target="{{< var milestones.fivehundredth.date >}}" data-suffix=" days to go" data-done="Done"></span>
+  </li>
+  <li data-date="{{< var milestones.ring.date >}}">
+    <span class="when mono">{{< var milestones.ring.label >}}</span>
+    <h3>Ring Weekend</h3>
+    <p>Firstie year begins with the class ring.</p>
+    <span class="left" data-countdown data-target="{{< var milestones.ring.date >}}" data-suffix=" days to go" data-done="Done"></span>
+  </li>
+  <li data-date="{{< var milestones.branch.date >}}">
+    <span class="when mono">{{< var milestones.branch.label >}}</span>
+    <h3>Branch Night</h3>
+    <p>Everyone opens their envelope at the same moment and finds out which branch they're headed to.</p>
+    <span class="left" data-countdown data-target="{{< var milestones.branch.date >}}" data-suffix=" days to go" data-done="Done"></span>
+  </li>
+  <li data-date="{{< var milestones.hundredth.date >}}">
+    <span class="when mono">{{< var milestones.hundredth.label >}}</span>
+    <h3>100th Night</h3>
+    <p>One hundred nights left.</p>
+    <span class="left" data-countdown data-target="{{< var milestones.hundredth.date >}}" data-suffix=" days to go" data-done="Done"></span>
+  </li>
+  <li class="is-final" data-date="{{< var graduation.date >}}">
+    <span class="when mono">{{< var graduation.label >}}</span>
+    <h3>Graduation</h3>
+    <p>Diplomas, commissions, and hats in the air over Michie Stadium.</p>
+    <span class="left" data-countdown data-target="{{< var graduation.date >}}" data-suffix=" days to go" data-done="Graduated"></span>
+  </li>
+</ol>
 ```
-:::
 
-::: {.g-col-12 .g-col-md-6 .g-col-lg-4}
-```{=html}
-<div class="milestone-card">
-  <h3 class="card-title">Branch Night</h3>
-  <div class="card-date">{{< var milestones.branch.label >}}</div>
-  <p>Firsties open their envelopes and learn which Army branch they will serve in.</p>
-  <div class="mini-countdown" data-countdown data-target="{{< var milestones.branch.date >}}" data-done="✓ Complete"></div>
-</div>
-```
-:::
-
-::: {.g-col-12 .g-col-md-6 .g-col-lg-4}
-```{=html}
-<div class="milestone-card">
-  <h3 class="card-title">100th Night</h3>
-  <div class="card-date">{{< var milestones.hundredth.label >}}</div>
-  <p>One hundred nights to go — the final big class celebration before graduation.</p>
-  <div class="mini-countdown" data-countdown data-target="{{< var milestones.hundredth.date >}}" data-done="✓ Complete"></div>
-</div>
-```
-:::
-
-::: {.g-col-12 .g-col-md-6 .g-col-lg-4}
-```{=html}
-<div class="milestone-card is-graduation">
-  <h3 class="card-title">Graduation</h3>
-  <div class="card-date">{{< var graduation.label >}}</div>
-  <p>Commissioning as Second Lieutenants and the hat toss at Michie Stadium.</p>
-  <div class="mini-countdown" data-countdown data-target="{{< var graduation.date >}}" data-done="Graduated!"></div>
-</div>
-```
-:::
-:::
-
-[Dates are approximate and will be updated as the Academy publishes its calendar.]{.estimate-note}
+[The 500th Night and Graduation dates are set. The others are approximate and will be updated once the Academy calendar is out.]{.small-note}

@@ -1,133 +1,201 @@
 /*-- scss:defaults --*/
-$wp-black: #0B0B0B;
-$wp-gold: #C5A253;
-$wp-gold-light: #E3CB8A;
-$wp-gray: #6E6E6E;
-$wp-gray-light: #EDEBE6;
+$ink: #1E1E1C;
+$paper: #F5F1E8;
+$cadet-gray: #6A6E70;
+$rule: #D9D2C3;
+$gold: #A8863A;
+$mono: "IBM Plex Mono", ui-monospace, monospace;
 
-$navbar-bg: $wp-black;
-$navbar-fg: $wp-gold-light;
-$navbar-hl: $wp-gold;
-$footer-bg: $wp-black;
-$footer-fg: $wp-gold-light;
+$navbar-bg: $paper;
+$navbar-fg: $ink;
+$navbar-hl: $gold;
+$footer-bg: $paper;
+$footer-fg: $cadet-gray;
 
 /*-- scss:rules --*/
-.navbar-title, h1, h2, h3, .countdown-label, .card-title {
-  letter-spacing: 0.04em;
+.navbar {
+  border-bottom: 1px solid $rule;
+  .navbar-title { font-weight: 600; letter-spacing: -0.01em; }
 }
+.nav-footer { border-top: 1px solid $rule; font-size: 0.9rem; }
 
-.navbar { border-bottom: 3px solid $wp-gold; }
-.nav-footer { border-top: 3px solid $wp-gold; font-family: "Cinzel", serif; }
+h1, h2, h3 { letter-spacing: -0.01em; }
+h2 { border-bottom: none; margin-top: 2.5rem; }
 
-/* ---------- Hero (home page) ---------- */
-.hero {
-  background:
-    radial-gradient(ellipse at top, rgba($wp-gold, 0.18), transparent 60%),
-    $wp-black;
-  color: $wp-gray-light;
-  text-align: center;
-  padding: clamp(2.5rem, 8vw, 5rem) 1rem;
-  border-bottom: 4px solid $wp-gold;
-  margin-top: -1rem;
-  margin-bottom: 2.5rem;
-
-  .eyebrow {
-    font-family: "Cinzel", serif;
-    color: $wp-gold;
-    letter-spacing: 0.3em;
-    text-transform: uppercase;
-    font-size: 0.95rem;
-    margin: 0;
-  }
-  .hero-title {
-    font-family: "Cinzel", serif;
-    font-weight: 900;
-    color: #fff;
-    font-size: clamp(2rem, 6vw, 3.5rem);
-    margin: 0.5rem 0 1.5rem;
-    border: none;
-  }
-  .stars { color: $wp-gold; letter-spacing: 0.6em; }
-}
-
-/* ---------- Countdown ---------- */
-.countdown-days {
-  font-family: "Cinzel", serif;
-  font-weight: 900;
-  color: $wp-gold;
-  font-size: clamp(4.5rem, 20vw, 10rem);
-  line-height: 1;
-  font-variant-numeric: tabular-nums;
-  text-shadow: 0 0 30px rgba($wp-gold, 0.35);
-}
-.countdown-label {
-  font-family: "Cinzel", serif;
+.mono {
+  font-family: $mono;
+  font-size: 0.82rem;
+  letter-spacing: 0.02em;
   text-transform: uppercase;
-  color: $wp-gray-light;
-  font-size: 1.1rem;
-  margin-top: 0.5rem;
+  color: $cadet-gray;
 }
-.countdown-clock {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 1rem;
-  margin-top: 1.75rem;
 
-  .unit {
-    min-width: 5rem;
-    padding: 0.75rem 0.5rem;
-    border: 1px solid rgba($wp-gold, 0.6);
-    border-radius: 6px;
-    background: rgba(255, 255, 255, 0.04);
-  }
-  .num {
-    display: block;
-    font-size: 1.9rem;
-    font-weight: 700;
-    color: #fff;
-    font-variant-numeric: tabular-nums;
-  }
-  .lbl {
-    font-size: 0.75rem;
-    text-transform: uppercase;
-    letter-spacing: 0.15em;
-    color: $wp-gold-light;
-  }
-}
-.target-date { margin-top: 1.5rem; color: $wp-gold-light; font-style: italic; }
-
-/* ---------- Milestone cards ---------- */
-.milestone-card {
-  height: 100%;
-  border: 1px solid $wp-gray-light;
-  border-top: 5px solid $wp-gold;
-  border-radius: 6px;
-  padding: 1.25rem 1.25rem 1rem;
-  background: #fff;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
-
-  .card-title { font-family: "Cinzel", serif; font-weight: 700; font-size: 1.25rem; margin: 0; }
-  .card-date { color: $wp-gray; font-size: 0.9rem; margin-bottom: 0.75rem; }
-  .mini-countdown {
-    font-family: "Cinzel", serif;
-    font-weight: 900;
-    font-size: 2rem;
-    color: $wp-black;
+/* ---------- Photos with captions ---------- */
+.photo {
+  margin: 2rem 0;
+  img { width: 100%; height: auto; display: block; border-radius: 2px; }
+  &.wide img { aspect-ratio: 16 / 7; object-fit: cover; object-position: 50% 62%; }
+  figcaption {
     margin-top: 0.5rem;
-  }
-  &.is-past {
-    border-top-color: $wp-gray;
-    opacity: 0.75;
-    .mini-countdown { color: $wp-gray; font-size: 1.25rem; }
-  }
-  &.is-graduation {
-    background: $wp-black;
-    color: $wp-gray-light;
-    border-color: $wp-gold;
-    .card-title, .mini-countdown { color: $wp-gold; }
-    .card-date { color: $wp-gold-light; }
+    font-size: 0.85rem;
+    color: $cadet-gray;
+    font-style: italic;
+    a { color: inherit; }
   }
 }
 
-.estimate-note { color: $wp-gray; font-size: 0.85rem; font-style: italic; }
+/* ---------- Home hero: full-bleed photo ---------- */
+#quarto-content > main.content:has(.hero) { padding-top: 0; margin-top: 0; }
+.column-screen:has(> .hero) { margin-top: 0; }
+main.content:has(.hero) > #title-block-header { display: none; }
+
+.hero {
+  position: relative;
+  min-height: min(88vh, 760px);
+  display: flex;
+  align-items: flex-end;
+  color: #fff;
+  overflow: hidden;
+  margin-bottom: 3rem;
+
+  > img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 40% 60%;
+  }
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(10, 12, 16, 0.78) 0%, rgba(10, 12, 16, 0.25) 45%, rgba(10, 12, 16, 0) 70%);
+  }
+  .hero-text {
+    position: relative;
+    z-index: 1;
+    max-width: 1100px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 1.5rem 2.75rem;
+  }
+  .big-number {
+    font-size: clamp(5.5rem, 19vw, 12rem);
+    font-weight: 600;
+    line-height: 0.9;
+    font-variant-numeric: lining-nums;
+    letter-spacing: -0.03em;
+  }
+  .lede {
+    font-size: clamp(1.2rem, 3vw, 1.7rem);
+    font-style: italic;
+    max-width: 32ch;
+    margin: 0.75rem 0 1.25rem;
+    line-height: 1.3;
+  }
+  .mono { color: rgba(255, 255, 255, 0.85); }
+  .credit {
+    position: absolute;
+    left: 0.75rem;
+    right: 0.75rem;
+    text-align: right;
+    bottom: 0.5rem;
+    z-index: 1;
+    font-size: 0.7rem;
+    color: rgba(255, 255, 255, 0.7);
+    a { color: inherit; }
+  }
+}
+
+/* ---------- Prose column on the home page ---------- */
+.prose {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 0 1rem;
+  font-size: 1.1rem;
+  b, strong { font-weight: 700; color: $ink; }
+}
+
+/* ---------- R-Day -> Graduation progress line ---------- */
+.journey {
+  margin: 1.75rem 0 0.5rem;
+  .track {
+    position: relative;
+    height: 6px;
+    background: $rule;
+    border-radius: 3px;
+  }
+  .fill {
+    height: 100%;
+    width: calc(var(--p, 0) * 1%);
+    background: $ink;
+    border-radius: 3px;
+  }
+  .you-are-here {
+    position: absolute;
+    top: 50%;
+    left: calc(var(--p, 0) * 1%);
+    width: 14px;
+    height: 14px;
+    margin: -7px 0 0 -7px;
+    border-radius: 50%;
+    background: $gold;
+    border: 2px solid $paper;
+  }
+  .ends {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-top: 0.5rem;
+    font-size: 0.72rem;
+    span { white-space: nowrap; }
+  }
+}
+
+/* ---------- Milestones timeline ---------- */
+.timeline {
+  list-style: none;
+  padding: 0;
+  margin: 2rem 0;
+  border-left: 2px solid $rule;
+
+  li {
+    position: relative;
+    padding: 0 0 2rem 1.75rem;
+    &::before {
+      content: "";
+      position: absolute;
+      left: -7px;
+      top: 0.45rem;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: $paper;
+      border: 2px solid $cadet-gray;
+    }
+  }
+  .when { display: block; text-transform: uppercase; }
+  h3 { margin: 0.1rem 0 0.3rem; font-size: 1.3rem; }
+  p { margin: 0; }
+  .left { display: inline-block; margin-top: 0.35rem; font-family: $mono; font-size: 0.85rem; }
+
+  li.is-past {
+    h3 { color: $cadet-gray; }
+    p { color: $cadet-gray; }
+    &::before { background: $cadet-gray; }
+  }
+  li.is-next {
+    &::before { background: $gold; border-color: $gold; }
+    .left { color: $ink; font-weight: 500; }
+    .left::before { content: "Next up · "; color: $gold; }
+  }
+  li.is-final h3 { font-size: 1.6rem; }
+}
+
+.small-note { font-size: 0.85rem; color: $cadet-gray; font-style: italic; }
+
+.credits {
+  padding-left: 1.1rem;
+  li { margin-bottom: 0.6rem; }
+}

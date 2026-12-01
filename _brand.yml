@@ -1,28 +1,29 @@
 color:
   palette:
-    black: "#0B0B0B"
-    gold: "#C5A253"
-    gold-light: "#E3CB8A"
-    gray: "#6E6E6E"
-    gray-light: "#EDEBE6"
-    white: "#FFFFFF"
-  background: white
-  foreground: black
-  primary: black
-  secondary: gray
-  light: gray-light
-  dark: black
-  link: "#7A5E1E"
+    ink: "#1E1E1C"
+    paper: "#F5F1E8"
+    cadet-gray: "#6A6E70"
+    rule: "#D9D2C3"
+    gold: "#A8863A"
+  background: paper
+  foreground: ink
+  primary: ink
+  secondary: cadet-gray
+  link: "#7B5F22"
 
 typography:
   fonts:
-    - family: Cinzel
-      source: google
-      weight: [500, 700, 900]
-    - family: Source Sans 3
+    - family: Source Serif 4
       source: google
       weight: [400, 600, 700]
-  base: Source Sans 3
+      style: [normal, italic]
+    - family: IBM Plex Mono
+      source: google
+      weight: [400, 500]
+  base:
+    family: Source Serif 4
+    line-height: 1.6
   headings:
-    family: Cinzel
-    weight: 700
+    family: Source Serif 4
+    weight: 600
+  monospace: IBM Plex Mono

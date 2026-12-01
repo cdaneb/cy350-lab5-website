@@ -6,28 +6,51 @@ page-layout: full
 ::: {.column-screen}
 ```{=html}
 <section class="hero">
-  <p class="eyebrow">United States Military Academy · West Point</p>
-  <div class="hero-title" role="heading" aria-level="1">Class of {{< var class >}}</div>
-  <div data-countdown data-mode="full"
-       data-target="{{< var graduation.date >}}"
-       data-done="Graduated! Congratulations, 2LTs!">
-    <noscript>Enable JavaScript to see the live countdown.</noscript>
+  <img src="assets/img/trophy-point-dawn.jpg"
+       alt="The Hudson River seen from Trophy Point at dawn, with a granite sphere and old cannon barrels in the foreground">
+  <div class="hero-text">
+    <div class="big-number" data-countdown data-target="{{< var graduation.date >}}" data-done="0">&nbsp;</div>
+    <p class="lede">days until the Class of {{< var class >}} throws its hats in the air.</p>
+    <p class="mono">GRADUATION · SAT {{< var graduation.short >}} · MICHIE STADIUM</p>
   </div>
-  <p class="target-date">Graduation Day · {{< var graduation.label >}} · Michie Stadium</p>
-  <p class="stars">★ ★ ★</p>
+  <span class="credit">Trophy Point at dawn. Photo: <a href="{{< var photos.trophy_point.url >}}">{{< var photos.trophy_point.credit >}}</a></span>
 </section>
 ```
 :::
 
-::: {.content-block style="max-width: 720px; margin: 0 auto; text-align: center;"}
-## The Long Gray Line
+::: {.prose}
+```{=html}
+<p class="mono">AS OF <span data-today>TODAY</span></p>
+```
 
-Every day on this clock is one more day of reveille, formations, WPRs, and
-Saturday inspections between the Class of {{< var class >}} and the day they
-toss their hats into the sky over Michie Stadium and take the oath as
-Second Lieutenants.
+## The long walk from R‑Day
 
-See the [Milestones](milestones.qmd) page for the stops along the way.
+The Class of {{< var class >}} reported on R-Day, {{< var rday.label >}}.
+Counting from that morning to graduation day, the class is now
+`<b data-percent data-start="{{< var rday.date >}}" data-end="{{< var graduation.date >}}">–</b>`{=html}
+of the way there.
 
-[Graduation date is an estimate until USMA publishes the official calendar.]{.estimate-note}
+```{=html}
+<div class="journey" data-progress data-start="{{< var rday.date >}}" data-end="{{< var graduation.date >}}">
+  <div class="track"><div class="fill"></div><div class="you-are-here" title="Today"></div></div>
+  <div class="ends mono"><span>R-DAY · JUL 2024</span><span>GRADUATION · MAY 2028</span></div>
+</div>
+```
+
+That still leaves
+`<b data-countdown data-unit="weeks" data-target="{{< var graduation.date >}}">–</b>`{=html} weeks,
+`<b data-countdown data-unit="saturdays" data-target="{{< var graduation.date >}}">–</b>`{=html} more Saturdays,
+and `<b data-countdown data-unit="armynavy" data-target="{{< var graduation.date >}}" data-done="no">–</b>`{=html}
+more Army–Navy games as cadets. Beat Navy.
+
+```{=html}
+<figure class="photo">
+  <img src="assets/img/hat-toss-2019.jpg" alt="Newly commissioned lieutenants throwing their hats in the air at Michie Stadium">
+  <figcaption>{{< var photos.hat_toss.caption >}} 2028 is next.
+    Photo: <a href="{{< var photos.hat_toss.url >}}">{{< var photos.hat_toss.credit >}}</a>.</figcaption>
+</figure>
+```
+
+Between now and then: 500th Night, Ring Weekend, Branch Night, and 100th Night.
+They're all on the [milestones page](milestones.qmd), each with its own count.
 :::

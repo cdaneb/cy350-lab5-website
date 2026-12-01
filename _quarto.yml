@@ -2,23 +2,22 @@ project:
   type: website
   resources:
     - assets/js/countdown.js
+    - assets/img/*.jpg
 
 website:
   title: "Class of 2028 Countdown"
   favicon: assets/img/star.svg
   navbar:
-    background: dark
     left:
       - href: index.qmd
         text: Countdown
       - href: milestones.qmd
         text: Milestones
       - href: about.qmd
-        text: About
+        text: About & credits
   page-footer:
-    background: dark
-    left: "★ Duty, Honor, Country ★"
-    right: "Beat Navy!"
+    left: "Class of 2028 · Beat Navy"
+    right: "Photos via [Wikimedia Commons](about.qmd#photo-credits)"
 
 format:
   html:

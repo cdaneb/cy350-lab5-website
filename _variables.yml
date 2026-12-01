@@ -1,26 +1,48 @@
-# Single source of truth for every date on the site.
-# Format: ISO 8601 with Eastern offset (EDT = -04:00, EST = -05:00).
-# Dates are best estimates until USMA publishes the official calendar.
+# Single source of truth for every date and photo credit on the site.
+# Dates: ISO 8601 with Eastern offset (EDT = -04:00, EST = -05:00).
 
 class: "2028"
 
 graduation:
-  date: "2028-05-27T10:00:00-04:00"
-  label: "Saturday, 27 May 2028"
+  date: "2028-05-20T10:00:00-04:00"
+  label: "Saturday, 20 May 2028"
+  short: "20 MAY 2028"
+
+rday:
+  date: "2024-07-01T06:00:00-04:00"
+  label: "1 July 2024"
 
 milestones:
   affirmation:
     date: "2026-08-15T19:00:00-04:00"
-    label: "August 2026"
+    label: "Aug 2026"
   fivehundredth:
-    date: "2027-01-13T18:00:00-05:00"
-    label: "January 2027"
+    date: "2027-01-23T18:00:00-05:00"
+    label: "23 Jan 2027"
   ring:
     date: "2027-08-28T18:00:00-04:00"
-    label: "August 2027"
+    label: "Aug 2027"
   branch:
     date: "2027-11-11T18:00:00-05:00"
-    label: "November 2027"
+    label: "Nov 2027"
   hundredth:
-    date: "2028-02-17T18:00:00-05:00"
-    label: "February 2028"
+    date: "2028-02-10T18:00:00-05:00"
+    label: "Feb 2028"
+
+photos:
+  trophy_point:
+    caption: "Looking north up the Hudson from Trophy Point, just after dawn."
+    credit: "Ahodges7, CC BY-SA 3.0, via Wikimedia Commons"
+    url: "https://commons.wikimedia.org/wiki/File:View_from_Trophy_Point,_West_Point_NY,_at_dawn_in_the_summertime.jpg"
+  plain:
+    caption: "The Plain in October, from the roof of the library."
+    credit: "Ahodges7, public domain, via Wikimedia Commons"
+    url: "https://commons.wikimedia.org/wiki/File:Hudson_River_West_Point_Plain.JPG"
+  chapel:
+    caption: "The Cadet Chapel, late December."
+    credit: "Ahodges7, public domain, via Wikimedia Commons"
+    url: "https://commons.wikimedia.org/wiki/File:Cadet_Chapel_USMA.JPG"
+  hat_toss:
+    caption: "Class of 2019, Michie Stadium, 25 May 2019."
+    credit: "U.S. Army, public domain, via Wikimedia Commons"
+    url: "https://commons.wikimedia.org/wiki/File:Congratulations!.jpg"
