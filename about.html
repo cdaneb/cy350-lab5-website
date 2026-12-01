@@ -44,14 +44,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-916e1d957aa2e2d21c4002595b1ed413.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-9f18ae6aabaf6c0e00f98c5a006862d7.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-916e1d957aa2e2d21c4002595b1ed413.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-14c7bbe76833d73d5da541e7f29dda3a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-56f80b4d66ec739ffc5ea0fb637117a2.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-14c7bbe76833d73d5da541e7f29dda3a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-17dfac773c896e9731302b3a72455309.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-4233547c7954f0a6fb07b554aa771be6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-17dfac773c896e9731302b3a72455309.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -109,7 +109,7 @@ ul.task-list li input[type="checkbox"] {
   </li>  
   <li class="nav-item">
     <a class="nav-link active" href="./about.html" aria-current="page"> 
-<span class="menu-text">About</span></a>
+<span class="menu-text">About &amp; credits</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -146,21 +146,30 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p><strong>Class of 2028 Countdown</strong> is a small website that counts down the days until graduation for the United States Military Academy Class of 2028. It was built with <a href="https://quarto.org">Quarto</a> for CY350, Lab 5.</p>
+<p>I built this site for CY350, Lab 5. A countdown is the kind of thing you end up checking more often than you’d admit, so it may as well look good.</p>
+<figure class="photo figure">
+  <img src="assets/img/cadet-chapel.jpg" alt="The Cadet Chapel at West Point, a gray granite Gothic building with a square tower" class="figure-img">
+  <figcaption>The Cadet Chapel, late December.
+    Photo: <a href="https://commons.wikimedia.org/wiki/File:Cadet_Chapel_USMA.JPG">Ahodges7, public domain, via Wikimedia Commons</a>.</figcaption>
+</figure>
 <section id="how-it-works" class="level2">
 <h2 class="anchored" data-anchor-id="how-it-works">How it works</h2>
+<p>The site is built with <a href="https://quarto.org">Quarto</a>. Every date lives in one file, <code>_variables.yml</code>. A short script works out the numbers in your browser each time you load the page, so the count is always current.</p>
+<p>Days are counted as calendar days, so the number changes once at midnight rather than ticking down by the hour. Graduation is set for <strong>Saturday, 20 May 2028</strong>.</p>
+</section>
+<section id="photo-credits" class="level2">
+<h2 class="anchored" data-anchor-id="photo-credits">Photo credits</h2>
+<p>All photos come from Wikimedia Commons and were resized for the web.</p>
 <ul>
-<li>Every date on the site lives in a single file, <code>_variables.yml</code>.</li>
-<li>A small script (<code>assets/js/countdown.js</code>) computes the time remaining in your browser, so the countdown is always current without rebuilding the site.</li>
+<li><strong>Trophy Point at dawn</strong> (home page): <a href="https://commons.wikimedia.org/wiki/File:View_from_Trophy_Point,_West_Point_NY,_at_dawn_in_the_summertime.jpg">Ahodges7</a>, licensed <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</li>
+<li><strong>Class of 2019 hat toss</strong> (home page): <a href="https://commons.wikimedia.org/wiki/File:Congratulations!.jpg">U.S. Army</a>, public domain as a work of the U.S. federal government.</li>
+<li><strong>The Plain in October</strong> (milestones): <a href="https://commons.wikimedia.org/wiki/File:Hudson_River_West_Point_Plain.JPG">Ahodges7</a>, released into the public domain by the author.</li>
+<li><strong>The Cadet Chapel</strong> (this page): <a href="https://commons.wikimedia.org/wiki/File:Cadet_Chapel_USMA.JPG">Ahodges7</a>, released into the public domain by the author.</li>
 </ul>
 </section>
-<section id="about-the-dates" class="level2">
-<h2 class="anchored" data-anchor-id="about-the-dates">About the dates</h2>
-<p>Graduation is assumed to be <strong>Saturday, 27 May 2028</strong>, following the pattern of recent years (the Saturday before Memorial Day). Milestone dates are approximate. All of them will be updated once USMA publishes the official calendar.</p>
-</section>
-<section id="disclaimer" class="level2">
-<h2 class="anchored" data-anchor-id="disclaimer">Disclaimer</h2>
-<p>This is an unofficial student project. It is not affiliated with or endorsed by the United States Military Academy, the U.S. Army, or the Department of Defense.</p>
+<section id="the-fine-print" class="level2">
+<h2 class="anchored" data-anchor-id="the-fine-print">The fine print</h2>
+<p>This is an unofficial student project. It is not affiliated with or endorsed by the United States Military Academy, the U.S. Army, or the Department of Defense. Appearance of U.S. Army imagery does not imply endorsement.</p>
 
 
 </section>
@@ -646,13 +655,13 @@ ul.task-list li input[type="checkbox"] {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>★ Duty, Honor, Country ★</p>
+<p>Class of 2028 · Beat Navy</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;
     </div>
     <div class="nav-footer-right">
-<p>Beat Navy!</p>
+<p>Photos via <a href="./about.html#photo-credits">Wikimedia Commons</a></p>
 </div>
   </div>
 </footer>

@@ -4,48 +4,48 @@
     "href": "about.html",
     "title": "About",
     "section": "",
-    "text": "Class of 2028 Countdown is a small website that counts down the days until graduation for the United States Military Academy Class of 2028. It was built with Quarto for CY350, Lab 5."
+    "text": "I built this site for CY350, Lab 5. A countdown is the kind of thing you end up checking more often than you’d admit, so it may as well look good."
   },
   {
     "objectID": "about.html#how-it-works",
     "href": "about.html#how-it-works",
     "title": "About",
     "section": "How it works",
-    "text": "How it works\n\nEvery date on the site lives in a single file, _variables.yml.\nA small script (assets/js/countdown.js) computes the time remaining in your browser, so the countdown is always current without rebuilding the site."
+    "text": "How it works\nThe site is built with Quarto. Every date lives in one file, _variables.yml. A short script works out the numbers in your browser each time you load the page, so the count is always current.\nDays are counted as calendar days, so the number changes once at midnight rather than ticking down by the hour. Graduation is set for Saturday, 20 May 2028."
   },
   {
-    "objectID": "about.html#about-the-dates",
-    "href": "about.html#about-the-dates",
+    "objectID": "about.html#photo-credits",
+    "href": "about.html#photo-credits",
     "title": "About",
-    "section": "About the dates",
-    "text": "About the dates\nGraduation is assumed to be Saturday, 27 May 2028, following the pattern of recent years (the Saturday before Memorial Day). Milestone dates are approximate. All of them will be updated once USMA publishes the official calendar."
+    "section": "Photo credits",
+    "text": "Photo credits\nAll photos come from Wikimedia Commons and were resized for the web.\n\nTrophy Point at dawn (home page): Ahodges7, licensed CC BY-SA 3.0.\nClass of 2019 hat toss (home page): U.S. Army, public domain as a work of the U.S. federal government.\nThe Plain in October (milestones): Ahodges7, released into the public domain by the author.\nThe Cadet Chapel (this page): Ahodges7, released into the public domain by the author."
   },
   {
-    "objectID": "about.html#disclaimer",
-    "href": "about.html#disclaimer",
+    "objectID": "about.html#the-fine-print",
+    "href": "about.html#the-fine-print",
     "title": "About",
-    "section": "Disclaimer",
-    "text": "Disclaimer\nThis is an unofficial student project. It is not affiliated with or endorsed by the United States Military Academy, the U.S. Army, or the Department of Defense."
+    "section": "The fine print",
+    "text": "The fine print\nThis is an unofficial student project. It is not affiliated with or endorsed by the United States Military Academy, the U.S. Army, or the Department of Defense. Appearance of U.S. Army imagery does not imply endorsement."
   },
   {
     "objectID": "milestones.html",
     "href": "milestones.html",
     "title": "Milestones",
     "section": "",
-    "text": "Affirmation\n  August 2026\n  Cows commit to finishing at West Point and serving in the Army — the start of the service obligation.\n  \n\n\n\n\n  500th Night\n  January 2027\n  Five hundred nights until graduation, celebrated with a formal dinner and dance.\n  \n\n\n\n\n  Ring Weekend\n  August 2027\n  Firsties receive the West Point class ring, the most enduring symbol of the Long Gray Line.\n  \n\n\n\n\n  Branch Night\n  November 2027\n  Firsties open their envelopes and learn which Army branch they will serve in.\n  \n\n\n\n\n  100th Night\n  February 2028\n  One hundred nights to go — the final big class celebration before graduation.\n  \n\n\n\n\n  Graduation\n  Saturday, 27 May 2028\n  Commissioning as Second Lieutenants and the hat toss at Michie Stadium.\n  \n\n\n\nDates are approximate and will be updated as the Academy publishes its calendar."
+    "text": "The big nights between R-Day and graduation for the Class of 2028. The dot moves down the list as each one passes.\n\n  \n  The Plain in October, from the roof of the library.\n    Photo: Ahodges7, public domain, via Wikimedia Commons.\n\n\n\n  \n    1 July 2024\n    R-Day\n    Reporting in at Ike Hall. Haircuts, the cadet in the red sash, and an oath on the Plain by evening.\n    \n  \n  \n    Aug 2026\n    Affirmation\n    The start of cow year, and the point where the commitment to serve becomes official.\n    \n  \n  \n    23 Jan 2027\n    500th Night\n    Five hundred nights out. A formal dinner and a dance in the middle of a gray Hudson Valley January.\n    \n  \n  \n    Aug 2027\n    Ring Weekend\n    Firstie year begins with the class ring.\n    \n  \n  \n    Nov 2027\n    Branch Night\n    Everyone opens their envelope at the same moment and finds out which branch they're headed to.\n    \n  \n  \n    Feb 2028\n    100th Night\n    One hundred nights left.\n    \n  \n  \n    Saturday, 20 May 2028\n    Graduation\n    Diplomas, commissions, and hats in the air over Michie Stadium.\n    \n  \n\nThe 500th Night and Graduation dates are set. The others are approximate and will be updated once the Academy calendar is out."
   },
   {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Class of 2028 Countdown",
     "section": "",
-    "text": "United States Military Academy · West Point\n  Class of 2028\n  \n    Enable JavaScript to see the live countdown.\n  \n  Graduation Day · Saturday, 27 May 2028 · Michie Stadium\n  ★ ★ ★"
+    "text": "days until the Class of 2028 throws its hats in the air.\n    GRADUATION · SAT 20 MAY 2028 · MICHIE STADIUM\n  \n  Trophy Point at dawn. Photo: Ahodges7, CC BY-SA 3.0, via Wikimedia Commons"
   },
   {
-    "objectID": "index.html#the-long-gray-line",
-    "href": "index.html#the-long-gray-line",
+    "objectID": "index.html#the-long-walk-from-rday",
+    "href": "index.html#the-long-walk-from-rday",
     "title": "Class of 2028 Countdown",
-    "section": "The Long Gray Line",
-    "text": "The Long Gray Line\nEvery day on this clock is one more day of reveille, formations, WPRs, and Saturday inspections between the Class of 2028 and the day they toss their hats into the sky over Michie Stadium and take the oath as Second Lieutenants.\nSee the Milestones page for the stops along the way.\nGraduation date is an estimate until USMA publishes the official calendar."
+    "section": "The long walk from R‑Day",
+    "text": "The long walk from R‑Day\nThe Class of 2028 reported on R-Day, 1 July 2024. Counting from that morning to graduation day, the class is now – of the way there.\n\n  \n  R-DAY · JUL 2024GRADUATION · MAY 2028\n\nThat still leaves – weeks, – more Saturdays, and – more Army–Navy games as cadets. Beat Navy.\n\n  \n  Class of 2019, Michie Stadium, 25 May 2019. 2028 is next.\n    Photo: U.S. Army, public domain, via Wikimedia Commons.\n\nBetween now and then: 500th Night, Ring Weekend, Branch Night, and 100th Night. They’re all on the milestones page, each with its own count."
   }
 ]
