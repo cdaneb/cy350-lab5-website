@@ -49,9 +49,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-916e1d957aa2e2d21c4002595b1ed413.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-17dfac773c896e9731302b3a72455309.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-4233547c7954f0a6fb07b554aa771be6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-17dfac773c896e9731302b3a72455309.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-d2e67e69be4d308d4a52de678b96f9b3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-fc6fbe27291ee5d6067ca6683a6efa7c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-d2e67e69be4d308d4a52de678b96f9b3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -146,9 +146,62 @@ ul.task-list li input[type="checkbox"] {
 <section id="the-long-walk-from-rday" class="level2">
 <h2 class="anchored" data-anchor-id="the-long-walk-from-rday">The long walk from R‑Day</h2>
 <p>The Class of 2028 reported on R-Day, 1 July 2024. Counting from that morning to graduation day, the class is now <b data-percent="" data-start="2024-07-01T06:00:00-04:00" data-end="2028-05-20T10:00:00-04:00">–</b> of the way there.</p>
-<div class="journey" data-progress="" data-start="2024-07-01T06:00:00-04:00" data-end="2028-05-20T10:00:00-04:00">
-  <div class="track"><div class="fill"></div><div class="you-are-here" title="Today"></div></div>
-  <div class="ends mono"><span>R-DAY · JUL 2024</span><span>GRADUATION · MAY 2028</span></div>
+<div class="progress-viz" data-start="2024-07-01T06:00:00-04:00" data-end="2028-05-20T10:00:00-04:00" data-years="Plebe|2024-07-01T06:00:00-04:00;Yuk|2025-08-15T00:00:00-04:00;Cow|2026-08-15T00:00:00-04:00;Firstie|2027-08-15T00:00:00-04:00">
+  <div class="viz-tabs" role="tablist" aria-label="How to show progress">
+    <button role="tab" data-view="line" aria-selected="true">Line</button>
+    <button role="tab" data-view="pie" aria-selected="false">Pie</button>
+    <button role="tab" data-view="weeks" aria-selected="false">Weeks</button>
+    <button role="tab" data-view="years" aria-selected="false">By year</button>
+  </div>
+
+  <div class="viz-panel" data-panel="line" role="tabpanel">
+    <div class="journey" data-progress="" data-start="2024-07-01T06:00:00-04:00" data-end="2028-05-20T10:00:00-04:00">
+      <div class="track"><div class="fill"></div><div class="you-are-here"></div></div>
+      <div class="ends mono"><span>R-DAY · JUL 2024</span><span>GRADUATION · MAY 2028</span></div>
+    </div>
+  </div>
+
+  <div class="viz-panel" data-panel="pie" role="tabpanel" hidden="">
+    <div class="pie-wrap">
+      <svg class="pie" viewbox="-150 -130 300 260" role="img" aria-label="Pie chart of time served, split by class year"></svg>
+      <div class="pie-key">
+        <div class="pie-big" data-percent="" data-start="2024-07-01T06:00:00-04:00" data-end="2028-05-20T10:00:00-04:00">–</div>
+        <div class="mono">of the time from R-Day to graduation is done</div>
+        <ul class="key">
+          <li><i class="sw done"></i>Done</li>
+          <li><i class="sw left"></i>Still to go</li>
+          <li><i class="sw now"></i>Today</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="viz-panel" data-panel="weeks" role="tabpanel" hidden="">
+    <div class="waffle" role="img" aria-label="One square for every week from R-Day to graduation"></div>
+    <p class="viz-note mono"><span data-weeks-done="">–</span> weeks done · <span data-weeks-left="">–</span> to go · each square is one week, each row half a year</p>
+  </div>
+
+  <div class="viz-panel" data-panel="years" role="tabpanel" hidden="">
+    <div class="meters"></div>
+  </div>
+
+  <details class="viz-table">
+    <summary class="mono">Show as a table</summary>
+    
+<table class="table table-sm caption-top">
+<thead>
+<tr class="header">
+<th data-quarto-table-cell-role="th">Year</th>
+<th data-quarto-table-cell-role="th">From</th>
+<th data-quarto-table-cell-role="th">To</th>
+<th data-quarto-table-cell-role="th">Done</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+
+  </details>
 </div>
 <p>That still leaves <b data-countdown="" data-unit="weeks" data-target="2028-05-20T10:00:00-04:00">–</b> weeks, <b data-countdown="" data-unit="saturdays" data-target="2028-05-20T10:00:00-04:00">–</b> more Saturdays, and <b data-countdown="" data-unit="armynavy" data-target="2028-05-20T10:00:00-04:00" data-done="no">–</b> more Army–Navy games as cadets. Beat Navy.</p>
 <figure class="photo figure">
@@ -654,6 +707,7 @@ ul.task-list li input[type="checkbox"] {
   </div>
 </footer>
 <script src="assets/js/countdown.js"></script>
+<script src="assets/js/progress-viz.js"></script>
 
 
 

@@ -56,6 +56,8 @@
       if (unit === "saturdays") v = saturdaysBetween(now, target);
       if (unit === "armynavy") v = armyNavyGamesBetween(now, target);
       el.textContent = fmt(v) + (el.dataset.suffix || "");
+      const u = el.parentElement && el.parentElement.querySelector(".u");
+      if (u && unit === "days") u.textContent = v === 1 ? "day to go" : "days to go";
     });
 
     document.querySelectorAll("[data-progress]").forEach((el) => {
