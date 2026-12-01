@@ -22,7 +22,8 @@ rather than ticking down by the hour. Graduation is set for
 
 ## Photo credits {#photo-credits}
 
-All photos come from Wikimedia Commons and were resized for the web.
+The scenic photos come from Wikimedia Commons; the milestone photos come from
+West Point's own Cadet Journey pages. All were resized for the web.
 
 - **Trophy Point at dawn** (home page): [Ahodges7]({{< var photos.trophy_point.url >}}),
   licensed [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
@@ -32,6 +33,9 @@ All photos come from Wikimedia Commons and were resized for the web.
   released into the public domain by the author.
 - **The Cadet Chapel** (this page): [Ahodges7]({{< var photos.chapel.url >}}),
   released into the public domain by the author.
+- **Milestone photos** (R-Day, Affirmation, 500th Night, Ring Weekend, Branch
+  Night, 100th Night, Graduation): [U.S. Military Academy](https://www.westpoint.edu/cadet-journey/milestones-and-traditions),
+  from the Academy's Cadet Journey pages.
 
 This site is not affiliated with or endorsed by the United States Military
 Academy, the U.S. Army, or the Department of War. Appearance of U.S. Army

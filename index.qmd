@@ -6,10 +6,10 @@ page-layout: full
 ::: {.column-screen}
 ```{=html}
 <section class="hero">
-  <img src="assets/img/trophy-point-dawn.jpg"
+  <img data-parallax src="assets/img/trophy-point-dawn.jpg"
        alt="The Hudson River seen from Trophy Point at dawn, with a granite sphere and old cannon barrels in the foreground">
   <div class="hero-text">
-    <div class="big-number" data-countdown data-target="{{< var graduation.date >}}" data-done="0">&nbsp;</div>
+    <div class="big-number" data-countdown data-countup data-target="{{< var graduation.date >}}" data-done="0">&nbsp;</div>
     <p class="lede">days until the Class of {{< var class >}} throws its hats in the air.</p>
     <p class="mono">GRADUATION · SAT {{< var graduation.short >}} · MICHIE STADIUM</p>
   </div>

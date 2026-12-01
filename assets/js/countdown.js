@@ -11,10 +11,23 @@
 //   .timeline li[data-date]   gets is-past / is-next classes
 (function () {
   const DAY = 86400000;
+  const prefersReduced =
+    window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   const midnight = (d) => new Date(d.getFullYear(), d.getMonth(), d.getDate());
   const daysBetween = (a, b) => Math.round((midnight(b) - midnight(a)) / DAY);
   const fmt = (n) => n.toLocaleString();
+
+  // Animate a number from 0 up to its real value, once, on first load.
+  function countUp(el, to, suffix) {
+    const dur = 1400, t0 = performance.now();
+    const ease = (x) => 1 - Math.pow(1 - x, 3);
+    (function step(t) {
+      const p = Math.min(1, (t - t0) / dur);
+      el.textContent = fmt(Math.round(to * ease(p))) + suffix;
+      if (p < 1) requestAnimationFrame(step);
+    })(performance.now());
+  }
 
   // Saturdays strictly after `from` and strictly before `to`.
   function saturdaysBetween(from, to) {
@@ -55,7 +68,13 @@
       if (unit === "weeks") v = Math.floor(days / 7);
       if (unit === "saturdays") v = saturdaysBetween(now, target);
       if (unit === "armynavy") v = armyNavyGamesBetween(now, target);
-      el.textContent = fmt(v) + (el.dataset.suffix || "");
+      const suffix = el.dataset.suffix || "";
+      if (el.hasAttribute("data-countup") && !el.dataset.counted && unit === "days" && !prefersReduced) {
+        el.dataset.counted = "1";
+        countUp(el, v, suffix);
+      } else {
+        el.textContent = fmt(v) + suffix;
+      }
       const u = el.parentElement && el.parentElement.querySelector(".u");
       if (u && unit === "days") u.textContent = v === 1 ? "day to go" : "days to go";
     });
@@ -82,4 +101,38 @@
 
   update();
   setInterval(update, 60000);
+})();
+
+// Gentle entrance for the home hero, once it's painted.
+(function () {
+  const hero = document.querySelector(".hero");
+  if (!hero) return;
+  requestAnimationFrame(() => requestAnimationFrame(() => hero.classList.add("is-ready")));
+})();
+
+// Parallax: nudge full-bleed photos as they pass through the viewport.
+// Images are sized a little taller than their frame so the edges never show.
+(function () {
+  if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const nodes = [...document.querySelectorAll("[data-parallax]")];
+  if (!nodes.length) return;
+  let ticking = false;
+
+  function apply() {
+    ticking = false;
+    const vh = window.innerHeight;
+    const amp = vh * 0.06; // stays within the image's 8% vertical slack
+    for (const n of nodes) {
+      const r = n.getBoundingClientRect();
+      if (r.bottom < -vh || r.top > vh * 2) continue; // offscreen, skip
+      const center = r.top + r.height / 2;
+      const rel = Math.max(-1, Math.min(1, (center - vh / 2) / vh));
+      n.style.transform = "translate3d(0," + (-rel * amp).toFixed(1) + "px,0)";
+    }
+  }
+  window.addEventListener("scroll", () => {
+    if (!ticking) { ticking = true; requestAnimationFrame(apply); }
+  }, { passive: true });
+  window.addEventListener("resize", apply);
+  apply();
 })();

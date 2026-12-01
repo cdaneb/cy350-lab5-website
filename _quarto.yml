@@ -3,6 +3,7 @@ project:
   resources:
     - assets/js/countdown.js
     - assets/js/progress-viz.js
+    - assets/js/milestones.js
     - assets/img/*.jpg
 
 website:
@@ -27,7 +28,12 @@ format:
       - brand
       - assets/css/theme.scss
     toc: false
+    anchor-sections: false
+    include-before-body:
+      text: |
+        <script>document.documentElement.classList.add("js");</script>
     include-after-body:
       text: |
         <script src="assets/js/countdown.js"></script>
         <script src="assets/js/progress-viz.js"></script>
+        <script src="assets/js/milestones.js"></script>

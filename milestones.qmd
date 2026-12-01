@@ -1,103 +1,137 @@
 ---
-title: "Milestones"
+pagetitle: "Milestones · Class of 2028 Countdown"
+page-layout: full
 ---
 
-The big nights between R-Day and graduation for the Class of {{< var class >}}.
-The big number is how many days are left until each one.
-
+::: {.column-screen}
 ```{=html}
-<figure class="photo wide">
-  <img src="assets/img/plain-autumn.jpg" alt="The Plain at West Point in autumn, with the Hudson River and Battle Monument beyond">
-  <figcaption>{{< var photos.plain.caption >}}
-    Photo: <a href="{{< var photos.plain.url >}}">{{< var photos.plain.credit >}}</a>.</figcaption>
-</figure>
+<nav class="ms-nav" aria-label="Jump to milestone"></nav>
 
-<ol class="timeline">
-  <li data-date="{{< var rday.date >}}">
-    <div class="days">
-      <span class="flag"></span>
-      <span class="n" data-countdown data-target="{{< var rday.date >}}" data-done="✓ Done">–</span>
-      <span class="u">days to go</span>
+<header class="ms-intro">
+  <img data-parallax src="assets/img/plain-autumn.jpg"
+       alt="The Plain at West Point in autumn, with the Hudson River and Battle Monument beyond">
+  <div class="ms-intro-text">
+    <p class="ms-eyebrow mono">Class of {{< var class >}}</p>
+    <h1>The long walk, one night at a time</h1>
+    <p>The big nights between R-Day and graduation — and how many days are left until each one.</p>
+  </div>
+  <div class="scroll-cue">Scroll</div>
+  <span class="credit">{{< var photos.plain.caption >}}
+    Photo: <a href="{{< var photos.plain.url >}}">{{< var photos.plain.credit >}}</a>.</span>
+</header>
+
+<div class="ms-sequence">
+
+  <section class="ms-scene" id="rday" data-date="{{< var rday.date >}}" data-title="R-Day">
+    <div class="ms-bg"><img data-parallax src="assets/img/milestone-rday.jpg"
+      alt="New cadets in Army PT uniforms standing in formation on R-Day"></div>
+    <div class="ms-content">
+      <p class="ms-kicker mono"><span class="ms-idx">01</span>&nbsp;·&nbsp;<span class="yr">Plebe year</span><span class="flag"></span></p>
+      <div class="ms-count">
+        <span class="ms-n" data-countdown data-target="{{< var rday.date >}}" data-done="Done">–</span>
+        <span class="ms-u u mono">days to go</span>
+      </div>
+      <h2 class="ms-title">R-Day</h2>
+      <span class="ms-when mono">{{< var rday.label >}}</span>
+      <p class="ms-desc">Reporting in at Ike Hall. Haircuts, the cadet in the red sash, and an oath on the Plain by evening — the first step of a 47-month journey.</p>
     </div>
-    <div class="body">
-      <span class="when mono">{{< var rday.label >}}</span>
-      <h3>R-Day</h3>
-      <p>Reporting in at Ike Hall. Haircuts, the cadet in the red sash, and an oath on the Plain by evening.</p>
+  </section>
+
+  <section class="ms-scene" id="affirmation" data-date="{{< var milestones.affirmation.date >}}" data-title="Affirmation">
+    <div class="ms-bg"><img data-parallax src="assets/img/milestone-affirmation.jpg"
+      alt="Cadets in white uniforms holding out challenge coins after the Affirmation ceremony"></div>
+    <div class="ms-content">
+      <p class="ms-kicker mono"><span class="ms-idx">02</span>&nbsp;·&nbsp;<span class="yr">Cow year begins</span><span class="flag"></span></p>
+      <div class="ms-count">
+        <span class="ms-n" data-countdown data-target="{{< var milestones.affirmation.date >}}" data-done="Done">–</span>
+        <span class="ms-u u mono">days to go</span>
+      </div>
+      <h2 class="ms-title">Affirmation</h2>
+      <span class="ms-when mono">{{< var milestones.affirmation.label >}}</span>
+      <p class="ms-desc">The night before cow year's first class, the Oath of Affirmation makes the commitment to serve official — the point where commitment becomes service.</p>
     </div>
-  </li>
-  <li data-date="{{< var milestones.affirmation.date >}}">
-    <div class="days">
-      <span class="flag"></span>
-      <span class="n" data-countdown data-target="{{< var milestones.affirmation.date >}}" data-done="✓ Done">–</span>
-      <span class="u">days to go</span>
+  </section>
+
+  <section class="ms-scene" id="500th" data-date="{{< var milestones.fivehundredth.date >}}" data-title="500th Night">
+    <div class="ms-bg"><img data-parallax src="assets/img/milestone-500th.jpg"
+      alt="A cadet in gray mess dress raising a glass at the 500th Night banquet"></div>
+    <div class="ms-content">
+      <p class="ms-kicker mono"><span class="ms-idx">03</span>&nbsp;·&nbsp;<span class="yr">Cow year</span><span class="flag"></span></p>
+      <div class="ms-count">
+        <span class="ms-n" data-countdown data-target="{{< var milestones.fivehundredth.date >}}" data-done="Done">–</span>
+        <span class="ms-u u mono">days to go</span>
+      </div>
+      <h2 class="ms-title">500th Night</h2>
+      <span class="ms-when mono">{{< var milestones.fivehundredth.label >}}</span>
+      <p class="ms-desc">Five hundred nights out — marked with a formal banquet in Washington Hall in the middle of a gray Hudson Valley January.</p>
     </div>
-    <div class="body">
-      <span class="when mono">{{< var milestones.affirmation.label >}}</span>
-      <h3>Affirmation</h3>
-      <p>The start of cow year, and the point where the commitment to serve becomes official.</p>
+  </section>
+
+  <section class="ms-scene" id="ring" data-date="{{< var milestones.ring.date >}}" data-title="Ring Weekend">
+    <div class="ms-bg"><img data-parallax src="assets/img/milestone-ring.jpg"
+      alt="Two cadets' hands side by side, each wearing a West Point class ring"></div>
+    <div class="ms-content">
+      <p class="ms-kicker mono"><span class="ms-idx">04</span>&nbsp;·&nbsp;<span class="yr">Firstie year begins</span><span class="flag"></span></p>
+      <div class="ms-count">
+        <span class="ms-n" data-countdown data-target="{{< var milestones.ring.date >}}" data-done="Done">–</span>
+        <span class="ms-u u mono">days to go</span>
+      </div>
+      <h2 class="ms-title">Ring Weekend</h2>
+      <span class="ms-when mono">{{< var milestones.ring.label >}}</span>
+      <p class="ms-desc">Firstie year opens with the command to “Don rings!” The class crest faces inward until graduation, when the Academy crest turns in to take its place.</p>
     </div>
-  </li>
-  <li data-date="{{< var milestones.fivehundredth.date >}}">
-    <div class="days">
-      <span class="flag"></span>
-      <span class="n" data-countdown data-target="{{< var milestones.fivehundredth.date >}}" data-done="✓ Done">–</span>
-      <span class="u">days to go</span>
+  </section>
+
+  <section class="ms-scene" id="branch" data-date="{{< var milestones.branch.date >}}" data-title="Branch Night">
+    <div class="ms-bg"><img data-parallax src="assets/img/milestone-branch.jpg"
+      alt="Two cadets smiling and holding up their branch assignment cards on Branch Night"></div>
+    <div class="ms-content">
+      <p class="ms-kicker mono"><span class="ms-idx">05</span>&nbsp;·&nbsp;<span class="yr">Firstie year</span><span class="flag"></span></p>
+      <div class="ms-count">
+        <span class="ms-n" data-countdown data-target="{{< var milestones.branch.date >}}" data-done="Done">–</span>
+        <span class="ms-u u mono">days to go</span>
+      </div>
+      <h2 class="ms-title">Branch Night</h2>
+      <span class="ms-when mono">{{< var milestones.branch.label >}}</span>
+      <p class="ms-desc">On the command “Open envelopes!” the whole class finds out at the same moment which branch of the Army it’s headed to.</p>
     </div>
-    <div class="body">
-      <span class="when mono">{{< var milestones.fivehundredth.label >}}</span>
-      <h3>500th Night</h3>
-      <p>Five hundred nights out. A formal dinner and a dance in the middle of a gray Hudson Valley January.</p>
+  </section>
+
+  <section class="ms-scene" id="100th" data-date="{{< var milestones.hundredth.date >}}" data-title="100th Night">
+    <div class="ms-bg"><img data-parallax src="assets/img/milestone-100th.jpg"
+      alt="The 100th Night banquet in the Cadet Mess Hall, seen from above"></div>
+    <div class="ms-content">
+      <p class="ms-kicker mono"><span class="ms-idx">06</span>&nbsp;·&nbsp;<span class="yr">Firstie year</span><span class="flag"></span></p>
+      <div class="ms-count">
+        <span class="ms-n" data-countdown data-target="{{< var milestones.hundredth.date >}}" data-done="Done">–</span>
+        <span class="ms-u u mono">days to go</span>
+      </div>
+      <h2 class="ms-title">100th Night</h2>
+      <span class="ms-when mono">{{< var milestones.hundredth.label >}}</span>
+      <p class="ms-desc">One hundred nights left — a formal banquet and the firstie-written, firstie-performed 100th Night Show, a tradition since 1871.</p>
     </div>
-  </li>
-  <li data-date="{{< var milestones.ring.date >}}">
-    <div class="days">
-      <span class="flag"></span>
-      <span class="n" data-countdown data-target="{{< var milestones.ring.date >}}" data-done="✓ Done">–</span>
-      <span class="u">days to go</span>
+  </section>
+
+  <section class="ms-scene is-final" id="graduation" data-date="{{< var graduation.date >}}" data-title="Graduation">
+    <div class="ms-bg"><img data-parallax src="assets/img/milestone-graduation.jpg"
+      alt="Three newly graduated cadets at Michie Stadium with a Go Army banner behind them"></div>
+    <div class="ms-content">
+      <p class="ms-kicker mono"><span class="ms-idx">07</span>&nbsp;·&nbsp;<span class="yr">The finish line</span><span class="flag"></span></p>
+      <div class="ms-count">
+        <span class="ms-n" data-countdown data-target="{{< var graduation.date >}}" data-done="Graduated">–</span>
+        <span class="ms-u u mono">days to go</span>
+      </div>
+      <h2 class="ms-title">Graduation</h2>
+      <span class="ms-when mono">{{< var graduation.label >}}</span>
+      <p class="ms-desc">Diplomas, commissions, and hats in the air over Michie Stadium. “Class dismissed!” — and the Class of {{< var class >}} joins the Army.</p>
     </div>
-    <div class="body">
-      <span class="when mono">{{< var milestones.ring.label >}}</span>
-      <h3>Ring Weekend</h3>
-      <p>Firstie year begins with the class ring.</p>
-    </div>
-  </li>
-  <li data-date="{{< var milestones.branch.date >}}">
-    <div class="days">
-      <span class="flag"></span>
-      <span class="n" data-countdown data-target="{{< var milestones.branch.date >}}" data-done="✓ Done">–</span>
-      <span class="u">days to go</span>
-    </div>
-    <div class="body">
-      <span class="when mono">{{< var milestones.branch.label >}}</span>
-      <h3>Branch Night</h3>
-      <p>Everyone opens their envelope at the same moment and finds out which branch they're headed to.</p>
-    </div>
-  </li>
-  <li data-date="{{< var milestones.hundredth.date >}}">
-    <div class="days">
-      <span class="flag"></span>
-      <span class="n" data-countdown data-target="{{< var milestones.hundredth.date >}}" data-done="✓ Done">–</span>
-      <span class="u">days to go</span>
-    </div>
-    <div class="body">
-      <span class="when mono">{{< var milestones.hundredth.label >}}</span>
-      <h3>100th Night</h3>
-      <p>One hundred nights left.</p>
-    </div>
-  </li>
-  <li class="is-final" data-date="{{< var graduation.date >}}">
-    <div class="days">
-      <span class="flag"></span>
-      <span class="n" data-countdown data-target="{{< var graduation.date >}}" data-done="✓ Graduated">–</span>
-      <span class="u">days to go</span>
-    </div>
-    <div class="body">
-      <span class="when mono">{{< var graduation.label >}}</span>
-      <h3>Graduation</h3>
-      <p>Diplomas, commissions, and hats in the air over Michie Stadium.</p>
-    </div>
-  </li>
-</ol>
+  </section>
+
+</div>
+
+<div class="ms-outro">
+  <p class="small-note">The 500th Night and Graduation dates are set. The others are approximate and will be updated once the Academy calendar is out.</p>
+  <p class="mono">Milestone photos via <a href="https://www.westpoint.edu/cadet-journey/milestones-and-traditions">West Point’s Cadet Journey</a>. <a href="index.qmd">← Back to the countdown</a></p>
+</div>
 ```
-
-[The 500th Night and Graduation dates are set. The others are approximate and will be updated once the Academy calendar is out.]{.small-note}
+:::
