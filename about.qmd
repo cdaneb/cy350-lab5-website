@@ -2,9 +2,6 @@
 title: "About"
 ---
 
-I built this site for CY350, Lab 5. A countdown is the kind of thing you end up
-checking more often than you'd admit, so it may as well look good.
-
 ```{=html}
 <figure class="photo">
   <img src="assets/img/cadet-chapel.jpg" alt="The Cadet Chapel at West Point, a gray granite Gothic building with a square tower">
@@ -36,8 +33,6 @@ All photos come from Wikimedia Commons and were resized for the web.
 - **The Cadet Chapel** (this page): [Ahodges7]({{< var photos.chapel.url >}}),
   released into the public domain by the author.
 
-## The fine print
-
-This is an unofficial student project. It is not affiliated with or endorsed
-by the United States Military Academy, the U.S. Army, or the Department of
-Defense. Appearance of U.S. Army imagery does not imply endorsement.
+This site is not affiliated with or endorsed by the United States Military
+Academy, the U.S. Army, or the Department of War. Appearance of U.S. Army
+imagery does not imply endorsement.
