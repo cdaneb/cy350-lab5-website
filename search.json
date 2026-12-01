@@ -4,13 +4,48 @@
     "href": "about.html",
     "title": "About",
     "section": "",
-    "text": "About this site"
+    "text": "Class of 2028 Countdown is a small website that counts down the days until graduation for the United States Military Academy Class of 2028. It was built with Quarto for CY350, Lab 5."
+  },
+  {
+    "objectID": "about.html#how-it-works",
+    "href": "about.html#how-it-works",
+    "title": "About",
+    "section": "How it works",
+    "text": "How it works\n\nEvery date on the site lives in a single file, _variables.yml.\nA small script (assets/js/countdown.js) computes the time remaining in your browser, so the countdown is always current without rebuilding the site."
+  },
+  {
+    "objectID": "about.html#about-the-dates",
+    "href": "about.html#about-the-dates",
+    "title": "About",
+    "section": "About the dates",
+    "text": "About the dates\nGraduation is assumed to be Saturday, 27 May 2028, following the pattern of recent years (the Saturday before Memorial Day). Milestone dates are approximate. All of them will be updated once USMA publishes the official calendar."
+  },
+  {
+    "objectID": "about.html#disclaimer",
+    "href": "about.html#disclaimer",
+    "title": "About",
+    "section": "Disclaimer",
+    "text": "Disclaimer\nThis is an unofficial student project. It is not affiliated with or endorsed by the United States Military Academy, the U.S. Army, or the Department of Defense."
+  },
+  {
+    "objectID": "milestones.html",
+    "href": "milestones.html",
+    "title": "Milestones",
+    "section": "",
+    "text": "Affirmation\n  August 2026\n  Cows commit to finishing at West Point and serving in the Army — the start of the service obligation.\n  \n\n\n\n\n  500th Night\n  January 2027\n  Five hundred nights until graduation, celebrated with a formal dinner and dance.\n  \n\n\n\n\n  Ring Weekend\n  August 2027\n  Firsties receive the West Point class ring, the most enduring symbol of the Long Gray Line.\n  \n\n\n\n\n  Branch Night\n  November 2027\n  Firsties open their envelopes and learn which Army branch they will serve in.\n  \n\n\n\n\n  100th Night\n  February 2028\n  One hundred nights to go — the final big class celebration before graduation.\n  \n\n\n\n\n  Graduation\n  Saturday, 27 May 2028\n  Commissioning as Second Lieutenants and the hat toss at Michie Stadium.\n  \n\n\n\nDates are approximate and will be updated as the Academy publishes its calendar."
   },
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "lab_5_website",
+    "title": "Class of 2028 Countdown",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
+    "text": "United States Military Academy · West Point\n  Class of 2028\n  \n    Enable JavaScript to see the live countdown.\n  \n  Graduation Day · Saturday, 27 May 2028 · Michie Stadium\n  ★ ★ ★"
+  },
+  {
+    "objectID": "index.html#the-long-gray-line",
+    "href": "index.html#the-long-gray-line",
+    "title": "Class of 2028 Countdown",
+    "section": "The Long Gray Line",
+    "text": "The Long Gray Line\nEvery day on this clock is one more day of reveille, formations, WPRs, and Saturday inspections between the Class of 2028 and the day they toss their hats into the sky over Michie Stadium and take the oath as Second Lieutenants.\nSee the Milestones page for the stops along the way.\nGraduation date is an estimate until USMA publishes the official calendar."
   }
 ]
