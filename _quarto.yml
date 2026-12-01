@@ -19,6 +19,7 @@ website:
         text: About & credits
   page-footer:
     left: "Class of 2028 · Beat Navy"
+    center: "Developed and maintained by CDT Dane Beels, Class of '28"
     right: "Photos via [Wikimedia Commons](about.qmd#photo-credits)"
 
 format:
