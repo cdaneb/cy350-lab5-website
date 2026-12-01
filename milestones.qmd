@@ -3,7 +3,7 @@ title: "Milestones"
 ---
 
 The big nights between R-Day and graduation for the Class of {{< var class >}}.
-The dot moves down the list as each one passes.
+The big number is how many days are left until each one.
 
 ```{=html}
 <figure class="photo wide">
@@ -14,46 +14,88 @@ The dot moves down the list as each one passes.
 
 <ol class="timeline">
   <li data-date="{{< var rday.date >}}">
-    <span class="when mono">{{< var rday.label >}}</span>
-    <h3>R-Day</h3>
-    <p>Reporting in at Ike Hall. Haircuts, the cadet in the red sash, and an oath on the Plain by evening.</p>
-    <span class="left" data-countdown data-target="{{< var rday.date >}}" data-suffix=" days to go" data-done="Done"></span>
+    <div class="days">
+      <span class="flag"></span>
+      <span class="n" data-countdown data-target="{{< var rday.date >}}" data-done="✓ Done">–</span>
+      <span class="u">days to go</span>
+    </div>
+    <div class="body">
+      <span class="when mono">{{< var rday.label >}}</span>
+      <h3>R-Day</h3>
+      <p>Reporting in at Ike Hall. Haircuts, the cadet in the red sash, and an oath on the Plain by evening.</p>
+    </div>
   </li>
   <li data-date="{{< var milestones.affirmation.date >}}">
-    <span class="when mono">{{< var milestones.affirmation.label >}}</span>
-    <h3>Affirmation</h3>
-    <p>The start of cow year, and the point where the commitment to serve becomes official.</p>
-    <span class="left" data-countdown data-target="{{< var milestones.affirmation.date >}}" data-suffix=" days to go" data-done="Done"></span>
+    <div class="days">
+      <span class="flag"></span>
+      <span class="n" data-countdown data-target="{{< var milestones.affirmation.date >}}" data-done="✓ Done">–</span>
+      <span class="u">days to go</span>
+    </div>
+    <div class="body">
+      <span class="when mono">{{< var milestones.affirmation.label >}}</span>
+      <h3>Affirmation</h3>
+      <p>The start of cow year, and the point where the commitment to serve becomes official.</p>
+    </div>
   </li>
   <li data-date="{{< var milestones.fivehundredth.date >}}">
-    <span class="when mono">{{< var milestones.fivehundredth.label >}}</span>
-    <h3>500th Night</h3>
-    <p>Five hundred nights out. A formal dinner and a dance in the middle of a gray Hudson Valley January.</p>
-    <span class="left" data-countdown data-target="{{< var milestones.fivehundredth.date >}}" data-suffix=" days to go" data-done="Done"></span>
+    <div class="days">
+      <span class="flag"></span>
+      <span class="n" data-countdown data-target="{{< var milestones.fivehundredth.date >}}" data-done="✓ Done">–</span>
+      <span class="u">days to go</span>
+    </div>
+    <div class="body">
+      <span class="when mono">{{< var milestones.fivehundredth.label >}}</span>
+      <h3>500th Night</h3>
+      <p>Five hundred nights out. A formal dinner and a dance in the middle of a gray Hudson Valley January.</p>
+    </div>
   </li>
   <li data-date="{{< var milestones.ring.date >}}">
-    <span class="when mono">{{< var milestones.ring.label >}}</span>
-    <h3>Ring Weekend</h3>
-    <p>Firstie year begins with the class ring.</p>
-    <span class="left" data-countdown data-target="{{< var milestones.ring.date >}}" data-suffix=" days to go" data-done="Done"></span>
+    <div class="days">
+      <span class="flag"></span>
+      <span class="n" data-countdown data-target="{{< var milestones.ring.date >}}" data-done="✓ Done">–</span>
+      <span class="u">days to go</span>
+    </div>
+    <div class="body">
+      <span class="when mono">{{< var milestones.ring.label >}}</span>
+      <h3>Ring Weekend</h3>
+      <p>Firstie year begins with the class ring.</p>
+    </div>
   </li>
   <li data-date="{{< var milestones.branch.date >}}">
-    <span class="when mono">{{< var milestones.branch.label >}}</span>
-    <h3>Branch Night</h3>
-    <p>Everyone opens their envelope at the same moment and finds out which branch they're headed to.</p>
-    <span class="left" data-countdown data-target="{{< var milestones.branch.date >}}" data-suffix=" days to go" data-done="Done"></span>
+    <div class="days">
+      <span class="flag"></span>
+      <span class="n" data-countdown data-target="{{< var milestones.branch.date >}}" data-done="✓ Done">–</span>
+      <span class="u">days to go</span>
+    </div>
+    <div class="body">
+      <span class="when mono">{{< var milestones.branch.label >}}</span>
+      <h3>Branch Night</h3>
+      <p>Everyone opens their envelope at the same moment and finds out which branch they're headed to.</p>
+    </div>
   </li>
   <li data-date="{{< var milestones.hundredth.date >}}">
-    <span class="when mono">{{< var milestones.hundredth.label >}}</span>
-    <h3>100th Night</h3>
-    <p>One hundred nights left.</p>
-    <span class="left" data-countdown data-target="{{< var milestones.hundredth.date >}}" data-suffix=" days to go" data-done="Done"></span>
+    <div class="days">
+      <span class="flag"></span>
+      <span class="n" data-countdown data-target="{{< var milestones.hundredth.date >}}" data-done="✓ Done">–</span>
+      <span class="u">days to go</span>
+    </div>
+    <div class="body">
+      <span class="when mono">{{< var milestones.hundredth.label >}}</span>
+      <h3>100th Night</h3>
+      <p>One hundred nights left.</p>
+    </div>
   </li>
   <li class="is-final" data-date="{{< var graduation.date >}}">
-    <span class="when mono">{{< var graduation.label >}}</span>
-    <h3>Graduation</h3>
-    <p>Diplomas, commissions, and hats in the air over Michie Stadium.</p>
-    <span class="left" data-countdown data-target="{{< var graduation.date >}}" data-suffix=" days to go" data-done="Graduated"></span>
+    <div class="days">
+      <span class="flag"></span>
+      <span class="n" data-countdown data-target="{{< var graduation.date >}}" data-done="✓ Graduated">–</span>
+      <span class="u">days to go</span>
+    </div>
+    <div class="body">
+      <span class="when mono">{{< var graduation.label >}}</span>
+      <h3>Graduation</h3>
+      <p>Diplomas, commissions, and hats in the air over Michie Stadium.</p>
+    </div>
   </li>
 </ol>
 ```

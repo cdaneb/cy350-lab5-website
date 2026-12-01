@@ -31,9 +31,54 @@ Counting from that morning to graduation day, the class is now
 of the way there.
 
 ```{=html}
-<div class="journey" data-progress data-start="{{< var rday.date >}}" data-end="{{< var graduation.date >}}">
-  <div class="track"><div class="fill"></div><div class="you-are-here" title="Today"></div></div>
-  <div class="ends mono"><span>R-DAY · JUL 2024</span><span>GRADUATION · MAY 2028</span></div>
+<div class="progress-viz"
+     data-start="{{< var rday.date >}}" data-end="{{< var graduation.date >}}"
+     data-years="Plebe|{{< var rday.date >}};Yuk|{{< var years.yuk >}};Cow|{{< var years.cow >}};Firstie|{{< var years.firstie >}}">
+  <div class="viz-tabs" role="tablist" aria-label="How to show progress">
+    <button role="tab" data-view="line" aria-selected="true">Line</button>
+    <button role="tab" data-view="pie" aria-selected="false">Pie</button>
+    <button role="tab" data-view="weeks" aria-selected="false">Weeks</button>
+    <button role="tab" data-view="years" aria-selected="false">By year</button>
+  </div>
+
+  <div class="viz-panel" data-panel="line" role="tabpanel">
+    <div class="journey" data-progress data-start="{{< var rday.date >}}" data-end="{{< var graduation.date >}}">
+      <div class="track"><div class="fill"></div><div class="you-are-here"></div></div>
+      <div class="ends mono"><span>R-DAY · JUL 2024</span><span>GRADUATION · MAY 2028</span></div>
+    </div>
+  </div>
+
+  <div class="viz-panel" data-panel="pie" role="tabpanel" hidden>
+    <div class="pie-wrap">
+      <svg class="pie" viewBox="-150 -130 300 260" role="img" aria-label="Pie chart of time served, split by class year"></svg>
+      <div class="pie-key">
+        <div class="pie-big" data-percent data-start="{{< var rday.date >}}" data-end="{{< var graduation.date >}}">–</div>
+        <div class="mono">of the time from R-Day to graduation is done</div>
+        <ul class="key">
+          <li><i class="sw done"></i>Done</li>
+          <li><i class="sw left"></i>Still to go</li>
+          <li><i class="sw now"></i>Today</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="viz-panel" data-panel="weeks" role="tabpanel" hidden>
+    <div class="waffle" role="img" aria-label="One square for every week from R-Day to graduation"></div>
+    <p class="viz-note mono"><span data-weeks-done>–</span> weeks done · <span data-weeks-left>–</span> to go · each square is one week, each row half a year</p>
+  </div>
+
+  <div class="viz-panel" data-panel="years" role="tabpanel" hidden>
+    <div class="meters"></div>
+  </div>
+
+  <details class="viz-table">
+    <summary class="mono">Show as a table</summary>
+    <table class="table table-sm">
+      <thead><tr><th>Year</th><th>From</th><th>To</th><th>Done</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </details>
 </div>
 ```
 

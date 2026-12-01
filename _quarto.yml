@@ -2,6 +2,7 @@ project:
   type: website
   resources:
     - assets/js/countdown.js
+    - assets/js/progress-viz.js
     - assets/img/*.jpg
 
 website:
@@ -29,3 +30,4 @@ format:
     include-after-body:
       text: |
         <script src="assets/js/countdown.js"></script>
+        <script src="assets/js/progress-viz.js"></script>

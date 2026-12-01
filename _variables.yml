@@ -12,6 +12,13 @@ rday:
   date: "2024-07-01T06:00:00-04:00"
   label: "1 July 2024"
 
+# Start of each class year (approximate: mid-August, when the academic year starts).
+# Plebe year starts on R-Day; firstie year ends at graduation.
+years:
+  yuk: "2025-08-15T00:00:00-04:00"
+  cow: "2026-08-15T00:00:00-04:00"
+  firstie: "2027-08-15T00:00:00-04:00"
+
 milestones:
   affirmation:
     date: "2026-08-15T19:00:00-04:00"
