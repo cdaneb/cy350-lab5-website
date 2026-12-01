@@ -42,16 +42,15 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-916e1d957aa2e2d21c4002595b1ed413.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-9f18ae6aabaf6c0e00f98c5a006862d7.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-916e1d957aa2e2d21c4002595b1ed413.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-d2e67e69be4d308d4a52de678b96f9b3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-fc6fbe27291ee5d6067ca6683a6efa7c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-d2e67e69be4d308d4a52de678b96f9b3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-bebf2758c3fdd786fc441d49eb7a4c6a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-a836471f3da3868a26704ec06b77dca6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-bebf2758c3fdd786fc441d49eb7a4c6a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -126,15 +125,16 @@ ul.task-list li input[type="checkbox"] {
     
 <!-- main -->
 <main class="content page-columns page-full column-body" id="quarto-document-content" tabindex="-1"><header id="title-block-header" class="quarto-title-block"></header>
+<script>document.documentElement.classList.add("js");</script>
 
 
 
 
 <div class="column-screen">
 <section class="hero">
-  <img src="assets/img/trophy-point-dawn.jpg" alt="The Hudson River seen from Trophy Point at dawn, with a granite sphere and old cannon barrels in the foreground">
+  <img data-parallax="" src="assets/img/trophy-point-dawn.jpg" alt="The Hudson River seen from Trophy Point at dawn, with a granite sphere and old cannon barrels in the foreground">
   <div class="hero-text">
-    <div class="big-number" data-countdown="" data-target="2028-05-20T10:00:00-04:00" data-done="0">&nbsp;</div>
+    <div class="big-number" data-countdown="" data-countup="" data-target="2028-05-20T10:00:00-04:00" data-done="0">&nbsp;</div>
     <p class="lede">days until the Class of 2028 throws its hats in the air.</p>
     <p class="mono">GRADUATION · SAT 20 MAY 2028 · MICHIE STADIUM</p>
   </div>
@@ -144,7 +144,7 @@ ul.task-list li input[type="checkbox"] {
 <div class="prose">
 <p class="mono">AS OF <span data-today="">TODAY</span></p>
 <section id="the-long-walk-from-rday" class="level2">
-<h2 class="anchored" data-anchor-id="the-long-walk-from-rday">The long walk from R‑Day</h2>
+<h2 data-anchor-id="the-long-walk-from-rday">The long walk from R‑Day</h2>
 <p>The Class of 2028 reported on R-Day, 1 July 2024. Counting from that morning to graduation day, the class is now <b data-percent="" data-start="2024-07-01T06:00:00-04:00" data-end="2028-05-20T10:00:00-04:00">–</b> of the way there.</p>
 <div class="progress-viz" data-start="2024-07-01T06:00:00-04:00" data-end="2028-05-20T10:00:00-04:00" data-years="Plebe|2024-07-01T06:00:00-04:00;Yuk|2025-08-15T00:00:00-04:00;Cow|2026-08-15T00:00:00-04:00;Firstie|2027-08-15T00:00:00-04:00">
   <div class="viz-tabs" role="tablist" aria-label="How to show progress">
@@ -218,13 +218,6 @@ ul.task-list li input[type="checkbox"] {
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
-    const icon = "";
-    const anchorJS = new window.AnchorJS();
-    anchorJS.options = {
-      placement: 'right',
-      icon: icon
-    };
-    anchorJS.add('.anchored');
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
         if (clz.startsWith('code-annotation-')) {                     
@@ -708,6 +701,7 @@ ul.task-list li input[type="checkbox"] {
 </footer>
 <script src="assets/js/countdown.js"></script>
 <script src="assets/js/progress-viz.js"></script>
+<script src="assets/js/milestones.js"></script>
 
 
 
